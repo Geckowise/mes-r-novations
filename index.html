@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f6f5f0">
+  <title>Mes rénovations</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar" aria-label="Navigation principale">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-6v-7h-4v7H4a1 1 0 0 1-1-1z"/><path d="M8 10h.01M16 10h.01"/></svg>
+        </span>
+        <span><span class="brand-name">Mes rénovations</span><span class="brand-caption">Votre maison, vos projets</span></span>
+      </div>
+      <p class="nav-label">Espace de travail</p>
+      <nav class="nav" aria-label="Sections">
+        <button class="nav-button active" type="button" data-view="home">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 10 9-7 9 7"/><path d="M5 9v11h14V9M9 20v-6h6v6"/></svg>Tableau de bord
+        </button>
+        <button class="nav-button" type="button" data-view="projects">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M9 4v6"/></svg>Mes projets
+        </button>
+        <button class="nav-button" type="button" data-view="planning">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18M8 14h2M14 14h2M8 17h2"/></svg>Planning
+        </button>
+        <button class="nav-button" type="button" data-view="budget">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M7 15h3M16 15h1"/></svg>Budget
+        </button>
+        <button class="nav-button" type="button" data-view="rooms">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V5a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v15"/><path d="M3 20h18M9 20v-6h6v6M8 7h.01M16 7h.01"/></svg>Pièces
+        </button>
+        <button class="nav-button" type="button" data-view="floorplan">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 7 6-4 6 3 6-3v14l-6 3-6-3-6 3z"/><path d="M9 3v14M15 6v14"/></svg>Maison complète
+        </button>
+        <button class="nav-button" type="button" data-view="renovation">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20 20 4l-3-3L1 17zM13 8l3 3M10 11l2 2M7 14l2 2"/></svg>Calcul rénovation
+        </button>
+        <button class="nav-button" type="button" data-view="materials">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 7 8-4 8 4-8 4z"/><path d="m4 7v10l8 4 8-4V7M12 11v10"/></svg>Matériaux
+        </button>
+        <button class="nav-button" type="button" data-view="journal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h10v18H7zM10 7h4M10 11h4M10 15h4"/><path d="M4 6v14a1 1 0 0 0 1 1"/></svg>Journal
+        </button>
+        <button class="nav-button" type="button" data-view="paint">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v7H4zM7 12v8h10v-8M9 8h6M12 12v4"/></svg>Peinture
+        </button>
+        <button class="nav-button" type="button" data-view="placo">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 3h16v18H4zM8 3v18M16 3v18M4 9h4M16 15h4"/></svg>Placo
+        </button>
+        <button class="nav-button" type="button" data-view="floor">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 19 12 4l9 15zM7 19l5-8 5 8M9 9l2 2M15 9l-2 2"/></svg>Sol
+        </button>
+      </nav>
+      <div class="sidebar-bottom"><strong>Un projet à la fois.</strong>Gardez vos idées, vos tâches et vos dépenses au même endroit.</div>
+    </aside>
+
+    <main class="main">
+      <div class="main-inner">
+        <header class="topbar">
+          <div class="mobile-brand">
+            <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-6v-7h-4v7H4a1 1 0 0 1-1-1z"/></svg></span>
+            Mes rénovations
+          </div>
+          <div>
+            <p class="eyebrow" id="page-eyebrow">Votre maison prend forme</p>
+            <h1 id="page-title">Bonjour !</h1>
+            <p class="page-description" id="page-description">Voici où en sont vos projets de rénovation.</p>
+          </div>
+          <div class="top-actions">
+            <label class="search">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+              <input id="search-input" type="search" placeholder="Rechercher dans l'application" aria-label="Rechercher dans l'application">
+            </label>
+            <button class="button" id="new-project-button" type="button">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+              <span>Nouveau projet</span>
+            </button>
+          </div>
+        </header>
+        <div class="global-data-tools" aria-label="Sauvegarde et rapports">
+          <button class="button secondary small" type="button" id="export-backup-button">Sauvegarder en JSON</button>
+          <button class="button secondary small" type="button" id="import-backup-button">Restaurer une sauvegarde</button>
+          <button class="button secondary small" type="button" id="export-report-button">Rapport PDF</button>
+          <input id="backup-file-input" type="file" accept=".json,application/json" hidden>
+          <input id="plan-import-file-input" type="file" accept=".jpg,.jpeg,.png,.pdf,image/jpeg,image/png,application/pdf" multiple hidden>
+        </div>
+        <div id="content" aria-live="polite"></div>
+      </div>
+    </main>
+  </div>
+
+  <dialog id="project-dialog">
+    <form class="dialog-inner" id="project-form">
+      <div class="dialog-top">
+        <div><h2 id="project-dialog-title">Un nouveau projet</h2><p id="project-dialog-description">Ajoutez les premières informations du chantier.</p></div>
+        <button class="close-button" type="button" data-close="project-dialog" aria-label="Fermer">×</button>
+      </div>
+      <div class="form-fields">
+        <input id="project-id" name="id" type="hidden">
+        <div class="field"><label for="project-name">Nom du projet</label><input id="project-name" name="name" maxlength="60" placeholder="Ex. Rénover la cuisine" required></div>
+        <div class="field"><label for="project-room">Pièce associée (facultatif)</label><select id="project-room" name="room"></select></div>
+        <div class="field"><label for="project-budget">Budget prévu (€)</label><input id="project-budget" name="budget" type="number" min="0" max="10000000" step="0.01" placeholder="Ex. 5000" required></div>
+        <div class="field"><label for="project-date">Date prévue (facultatif)</label><input id="project-date" name="due" type="date"></div>
+      </div>
+      <div class="dialog-actions"><button class="button secondary" type="button" data-close="project-dialog">Annuler</button><button class="button" id="project-submit" type="submit">Créer le projet</button></div>
+    </form>
+  </dialog>
+
+  <dialog id="room-dialog">
+    <form class="dialog-inner" id="room-form">
+      <div class="dialog-top">
+        <div><h2 id="room-dialog-title">Ajouter une pièce</h2><p id="room-dialog-description">Créez une pièce pour organiser vos projets.</p></div>
+        <button class="close-button" type="button" data-close="room-dialog" aria-label="Fermer">×</button>
+      </div>
+      <div class="form-fields">
+        <input id="room-id" name="id" type="hidden">
+        <div class="field"><label for="room-name">Nom de la pièce</label><input id="room-name" name="name" maxlength="40" placeholder="Ex. Salle de bains" required></div>
+        <div class="room-measure-grid">
+          <div class="field"><label for="room-length">Longueur (m)</label><input id="room-length" name="length" type="number" min="0.01" max="1000" step="0.01" placeholder="Ex. 4,20"></div>
+          <div class="field"><label for="room-width">Largeur (m)</label><input id="room-width" name="width" type="number" min="0.01" max="1000" step="0.01" placeholder="Ex. 3,50"></div>
+          <div class="field"><label for="room-height">Hauteur (m)</label><input id="room-height" name="height" type="number" min="0.01" max="1000" step="0.01" placeholder="Ex. 2,50"></div>
+          <div class="field"><label for="room-surface">Surface (m²)</label><input id="room-surface" name="surface" type="number" min="0.01" max="1000000" step="0.01" placeholder="Calculée avec longueur × largeur"></div>
+        </div>
+        <p class="form-hint" id="room-measure-hint">La surface est calculée automatiquement si la longueur et la largeur sont renseignées. Vous pouvez aussi la saisir directement.</p>
+        <div class="field"><label for="room-description">Description (facultatif)</label><textarea id="room-description" name="description" rows="4" maxlength="500" placeholder="Ex. Chambre côté jardin, à repeindre."></textarea></div>
+        <div class="room-photo-form">
+          <div class="room-photo-field">
+            <label for="room-photo-before-input">Photo avant</label>
+            <input id="room-photo-before-input" type="file" accept="image/*" capture="environment" data-room-photo="before">
+            <div class="room-photo-form-preview">
+              <img id="room-photo-before-preview" alt="Aperçu de la photo avant" hidden>
+              <span id="room-photo-before-empty">Aucune photo sélectionnée</span>
+            </div>
+            <button class="text-button danger" id="room-photo-before-clear" type="button" hidden>Retirer la photo</button>
+          </div>
+          <div class="room-photo-field">
+            <label for="room-photo-after-input">Photo après</label>
+            <input id="room-photo-after-input" type="file" accept="image/*" capture="environment" data-room-photo="after">
+            <div class="room-photo-form-preview">
+              <img id="room-photo-after-preview" alt="Aperçu de la photo après" hidden>
+              <span id="room-photo-after-empty">Aucune photo sélectionnée</span>
+            </div>
+            <button class="text-button danger" id="room-photo-after-clear" type="button" hidden>Retirer la photo</button>
+          </div>
+        </div>
+        <p class="form-hint">Les photos sont réduites pour économiser l’espace et enregistrées sur cet appareil avec vos données.</p>
+      </div>
+      <div class="dialog-actions"><button class="button secondary" type="button" data-close="room-dialog">Annuler</button><button class="button" id="room-submit" type="submit">Ajouter la pièce</button></div>
+    </form>
+  </dialog>
+
+  <dialog id="task-dialog">
+    <form class="dialog-inner" id="task-form">
+      <div class="dialog-top">
+        <div><h2 id="task-dialog-title">Ajouter une tâche</h2><p id="task-dialog-description">Notez la prochaine étape à réaliser.</p></div>
+        <button class="close-button" type="button" data-close="task-dialog" aria-label="Fermer">×</button>
+      </div>
+      <div class="form-fields">
+        <input id="task-id" name="id" type="hidden">
+        <div class="field"><label for="task-name">Tâche à réaliser</label><input id="task-name" name="title" maxlength="100" placeholder="Ex. Choisir la peinture" required></div>
+        <div class="field"><label for="task-project">Projet associé</label><select id="task-project" name="projectId" required></select></div>
+        <div class="field"><label for="task-description">Description (facultatif)</label><textarea id="task-description" name="description" rows="3" maxlength="500" placeholder="Détaillez le travail à réaliser."></textarea></div>
+        <div class="field"><label for="task-due">Date prévue (facultatif)</label><input id="task-due" name="due" type="date"></div>
+        <div class="field"><label for="task-status">Statut</label><select id="task-status" name="status"><option value="todo">À faire</option><option value="in-progress">En cours</option><option value="done">Terminée</option></select></div>
+        <label class="check-field" for="task-done"><input id="task-done" name="done" type="checkbox"> Tâche terminée</label>
+      </div>
+      <div class="dialog-actions"><button class="button secondary" type="button" data-close="task-dialog">Annuler</button><button class="button" id="task-submit" type="submit">Ajouter la tâche</button></div>
+    </form>
+  </dialog>
+
+  <dialog id="expense-dialog">
+    <form class="dialog-inner" id="expense-form">
+      <div class="dialog-top">
+        <div><h2 id="expense-dialog-title">Ajouter une dépense</h2><p id="expense-dialog-description">Gardez une trace de vos achats de rénovation.</p></div>
+        <button class="close-button" type="button" data-close="expense-dialog" aria-label="Fermer">×</button>
+      </div>
+      <div class="form-fields">
+        <input id="expense-id" name="id" type="hidden">
+        <div class="field"><label for="expense-name">À quoi correspond cette dépense ?</label><input id="expense-name" name="title" maxlength="80" placeholder="Ex. Peinture et pinceaux" required></div>
+        <div class="field"><label for="expense-project">Projet associé</label><select id="expense-project" name="projectId" required></select></div>
+        <div class="field"><label for="expense-amount">Montant (€)</label><input id="expense-amount" name="amount" type="number" min="0.01" max="10000000" step="0.01" placeholder="Ex. 125,50" required></div>
+        <div class="field"><label for="expense-date">Date</label><input id="expense-date" name="date" type="date" required></div>
+      </div>
+      <div class="dialog-actions"><button class="button secondary" type="button" data-close="expense-dialog">Annuler</button><button class="button" id="expense-submit" type="submit">Enregistrer</button></div>
+    </form>
+  </dialog>
+
+  <dialog id="material-dialog">
+    <form class="dialog-inner" id="material-form">
+      <div class="dialog-top">
+        <div><h2 id="material-dialog-title">Ajouter un matériau</h2><p id="material-dialog-description">Planifiez les achats de votre projet.</p></div>
+        <button class="close-button" type="button" data-close="material-dialog" aria-label="Fermer">×</button>
+      </div>
+      <div class="form-fields">
+        <input id="material-id" name="id" type="hidden">
+        <div class="field"><label for="material-name">Nom du matériau</label><input id="material-name" name="name" maxlength="80" placeholder="Ex. Peinture blanche" required></div>
+        <div class="field"><label for="material-project">Projet associé</label><select id="material-project" name="projectId" required></select></div>
+        <div class="material-input-grid">
+          <div class="field"><label for="material-quantity">Quantité</label><input id="material-quantity" name="quantity" type="number" min="0.01" max="1000000" step="0.01" placeholder="Ex. 3" required></div>
+          <div class="field"><label for="material-unit">Unité</label><select id="material-unit" name="unit"><option value="unité">unité</option><option value="m">m</option><option value="m²">m²</option><option value="m³">m³</option><option value="kg">kg</option><option value="L">L</option><option value="sac">sac</option><option value="paquet">paquet</option><option value="lot">lot</option></select></div>
+        </div>
+        <div class="field"><label for="material-unit-price">Prix par unité (€)</label><input id="material-unit-price" name="unitPrice" type="number" min="0" max="10000000" step="0.01" placeholder="Ex. 24,90" required></div>
+        <p class="form-hint" id="material-total-preview">Coût estimé : 0,00 €</p>
+        <label class="check-field" for="material-purchased"><input id="material-purchased" name="purchased" type="checkbox"> Matériau déjà acheté</label>
+      </div>
+      <div class="dialog-actions"><button class="button secondary" type="button" data-close="material-dialog">Annuler</button><button class="button" id="material-submit" type="submit">Ajouter le matériau</button></div>
+    </form>
+  </dialog>
+
+  <dialog id="journal-dialog">
+    <form class="dialog-inner" id="journal-form">
+      <div class="dialog-top">
+        <div><h2 id="journal-dialog-title">Nouvelle note de chantier</h2><p id="journal-dialog-description">Gardez une trace datée de l'avancement des travaux.</p></div>
+        <button class="close-button" type="button" data-close="journal-dialog" aria-label="Fermer">×</button>
+      </div>
+      <div class="form-fields">
+        <input id="journal-id" name="id" type="hidden">
+        <div class="field"><label for="journal-project">Projet associé</label><select id="journal-project" name="projectId" required></select></div>
+        <div class="field"><label for="journal-date">Date</label><input id="journal-date" name="date" type="date" required></div>
+        <div class="field"><label for="journal-title">Titre de la note</label><input id="journal-title" name="title" maxlength="100" placeholder="Ex. Réception des matériaux" required></div>
+        <div class="field"><label for="journal-content">Compte rendu</label><textarea id="journal-content" name="content" rows="5" maxlength="3000" placeholder="Avancement, décisions prises, problèmes rencontrés…" required></textarea></div>
+      </div>
+      <div class="dialog-actions"><button class="button secondary" type="button" data-close="journal-dialog">Annuler</button><button class="button" id="journal-submit" type="submit">Enregistrer la note</button></div>
+    </form>
+  </dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="vendor/three.min.js" defer></script>
+  <script src="floorplan-3d.js" defer></script>
+  <script src="script.js" defer></script>
+</body>
+</html>

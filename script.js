@@ -6353,7 +6353,7 @@
                 point.y - floorPlanRoomDraft.points[floorPlanRoomDraft.points.length - 1].y
               )) + " m · " + angleSnap.angle + "°"
             }
-            : snap);
+            : snap;
           updateFloorPlanSnapIndicator(drawingCanvas, activeSnap);
           if (plan.backgroundType && (point.x < 0 || point.y < 0 ||
             point.x > plan.backgroundWidth || point.y > plan.backgroundHeight)) {
